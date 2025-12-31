@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vince Battiato Mechanical Repairs | Trusted Mechanic Croydon Park | European, Classic & 4WD Specialist</title>
+    <meta name="description" content="Highly trusted mechanic in Croydon Park, Inner West Sydney. Expert servicing for European cars, classic vehicles, 4WD and everyday cars. 5.0 Google rating. Call (02) 9799 5083">
+    
+    <meta property="og:title" content="Vince Battiato Mechanical Repairs | Trusted Croydon Park Mechanic">
+    <meta property="og:description" content="5.0-rated mechanic specialising in European, classic & 4WD vehicles. Honest, skilled service in Inner West Sydney.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_AU">
+    
+    <!-- reCAPTCHA -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutomotiveBusiness",
+      "name": "Vince Battiato Mechanical Repairs",
+      "image": "assets/images/hero-workshop.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rear 45 Georges River Road",
+        "addressLocality": "Croydon Park",
+        "addressRegion": "NSW",
+        "postalCode": "2133",
+        "addressCountry": "AU"
+      },
+      "telephone": "+61297995083",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "08:30",
+          "closes": "13:00"
+        }
+      ],
+      "priceRange": "$$",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "48"
+      }
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --color-primary: #1a2942;
+            --color-secondary: #d4a574;
+            --color-accent: #0066cc;
+            --color-dark: #0d1117;
+            --color-light: #f0f4f9;
+            --color-grey: #5a6b7d;
+            --color-grey-light: #e8ecf1;
+            --color-border: #cbd5e1;
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 3rem;
+            --spacing-xl: 4rem;
+            --max-width: 1200px;
+            --shadow-sm: 0 1px 2px rgba(13, 17, 23, 0.08);
+            --shadow-md: 0 3px 12px rgba(13, 17, 23, 0.12);
+            --shadow-lg: 0 8px 24px rgba(13, 17, 23, 0.15);
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--color-dark);
+            background: #f8fafb;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #ffffff 0%, #f9fbfd 100%);
+            border-bottom: 1px solid var(--color-border);
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .header-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: var(--spacing-sm) var(--spacing-md);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: var(--spacing-md);
+        }
+        
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            line-height: 1.2;
+        }
+        
+        .menu-toggle {
+            display: block;
+            background: none;
+            border: 2px solid var(--color-primary);
+            color: var(--color-primary);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 4px;
+        }
+        
+        .nav {
+            display: none;
+        }
+        
+        .nav.active {
+            display: block;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: #fff;
+            border-top: 1px solid var(--color-border);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .nav ul {
+            list-style: none;
+            padding: var(--spacing-md);
+        }
+        
+        .nav li {
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .nav a {
+            color: var(--color-dark);
+            font-weight: 500;
+            transition: color 0.2s;
+            display: block;
+        }
+        
+        .nav a:hover {
+            color: var(--color-accent);
+        }
+        
+        .header-cta {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+        
+        .phone-link {
+            color: var(--color-primary);
+            font-weight: 600;
+            white-space: nowrap;
+            display: none;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            border-radius: 4px;
+            transition: all 0.2s;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--color-accent) 0%, #0052a3 100%);
+            color: #fff;
+        }
+        
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--color-primary);
+            color: #fff;
+        }
+        
+        .hero {
+            position: relative;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            color: #fff;
+            overflow: hidden;
+            background: linear-gradient(135deg, #1a2942 0%, #0d1117 100%);
+        }
+        
+        .hero-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(26, 41, 66, 0.92) 0%, rgba(13, 17, 23, 0.88) 100%);
+        }
+        
+        .hero-content {
+            position: relative;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: var(--spacing-xl) var(--spacing-md);
+            z-index: 1;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: var(--spacing-sm);
+            font-weight: 700;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.25rem;
+            line-height: 1.5;
+            margin-bottom: var(--spacing-md);
+            max-width: 600px;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        
+        .hero-cta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-md);
+        }
+        
+        .trust-bar {
+            background: var(--color-light);
+            border-bottom: 1px solid var(--color-border);
+            padding: var(--spacing-md);
+        }
+        
+        .trust-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-sm);
+            text-align: center;
+        }
+        
+        .trust-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+        
+        .trust-item strong {
+            color: var(--color-primary);
+        }
+        
+        .stars {
+            color: #f59e0b;
+        }
+        
+        section {
+            padding: var(--spacing-xl) var(--spacing-md);
+        }
+        
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .section-header h2 {
+            font-size: 2rem;
+            color: var(--color-primary);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .section-header p {
+            font-size: 1.125rem;
+            color: var(--color-grey);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+        
+        .service-card {
+            background: #ffffff;
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            padding: var(--spacing-md);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: var(--shadow-sm);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--color-accent) 0%, var(--color-secondary) 100%);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .service-card:hover {
+            border-color: var(--color-accent);
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+        
+        .service-card h3 {
+            color: var(--color-primary);
+            margin-bottom: var(--spacing-xs);
+            font-size: 1.25rem;
+        }
+        
+        .service-card p {
+            color: var(--color-grey);
+            line-height: 1.6;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .service-cta {
+            display: inline-block;
+            color: var(--color-accent);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.2s;
+        }
+        
+        .service-cta:hover {
+            color: var(--color-secondary);
+            transform: translateX(4px);
+        }
+        
+        .why-choose {
+            background: var(--color-light);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+        
+        .feature-card {
+            background: #ffffff;
+            padding: var(--spacing-md);
+            border-radius: 12px;
+            border-left: 4px solid var(--color-accent);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .feature-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateX(4px);
+        }
+        
+        .feature-card h3 {
+            color: var(--color-primary);
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .feature-card p {
+            color: var(--color-grey);
+        }
+        
+        .vehicles-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+        
+        .vehicle-card {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: var(--shadow-sm);
+        }
+        
+        .vehicle-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+        
+        .vehicle-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .vehicle-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 100%);
+            padding: var(--spacing-md);
+            color: #fff;
+        }
+        
+        .vehicle-overlay h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.25rem;
+        }
+        
+        .vehicle-overlay p {
+            font-size: 0.875rem;
+            color: rgba(255,255,255,0.9);
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+        
+        .about-text h2 {
+            color: var(--color-primary);
+            margin-bottom: var(--spacing-md);
+            font-size: 2rem;
+        }
+        
+        .about-text p {
+            color: var(--color-grey);
+            margin-bottom: var(--spacing-sm);
+            line-height: 1.8;
+        }
+        
+        .about-image {
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .about-image img {
+            width: 100%;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+        }
+        
+        .testimonials {
+            background: var(--color-light);
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+        
+        .testimonial-card {
+            background: #ffffff;
+            padding: var(--spacing-md);
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid var(--color-border);
+        }
+        
+        .testimonial-card:hover {
+            box-shadow: var(--shadow-md);
+            border-color: var(--color-accent);
+        }
+        
+        .testimonial-stars {
+            color: #f59e0b;
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .testimonial-text {
+            color: var(--color-grey);
+            margin-bottom: var(--spacing-sm);
+            line-height: 1.7;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            color: var(--color-primary);
+            font-weight: 600;
+        }
+        
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+        }
+        
+        .location-info h3 {
+            color: var(--color-primary);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .location-details {
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .location-details p {
+            color: var(--color-grey);
+            margin-bottom: 0.5rem;
+        }
+        
+        .location-details strong {
+            color: var(--color-dark);
+        }
+        
+        .hours-table {
+            border: 1px solid var(--color-border);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .hours-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.75rem var(--spacing-sm);
+            border-bottom: 1px solid var(--color-border);
+        }
+        
+        .hours-row:last-child {
+            border-bottom: none;
+        }
+        
+        .hours-row:nth-child(even) {
+            background: var(--color-light);
+        }
+        
+        .map-container {
+            border-radius: 8px;
+            overflow: hidden;
+            background: var(--color-border);
+            aspect-ratio: 16/9;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .contact {
+            background: var(--color-light);
+        }
+        
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: var(--spacing-lg);
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--color-border);
+        }
+        
+        .form-group {
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--color-primary);
+            font-weight: 600;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--color-border);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.2s;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--color-accent);
+            box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .error-message {
+            color: #dc2626;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+        
+        .form-group.error input,
+        .form-group.error textarea {
+            border-color: #dc2626;
+        }
+        
+        .form-group.error .error-message {
+            display: block;
+        }
+        
+        .footer {
+            background: var(--color-primary);
+            color: #fff;
+            padding: var(--spacing-lg) var(--spacing-md);
+            border-top: 1px solid rgba(212, 165, 116, 0.2);
+        }
+        
+        .footer-grid {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .footer-section h4 {
+            margin-bottom: var(--spacing-sm);
+            color: #fff;
+        }
+        
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255,255,255,0.8);
+            line-height: 1.8;
+        }
+        
+        .footer-section a:hover {
+            color: #fff;
+        }
+        
+        .footer-bottom {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding-top: var(--spacing-md);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            color: rgba(255,255,255,0.7);
+            font-size: 0.875rem;
+        }
+        
+        @media (min-width: 640px) {
+            .trust-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .vehicles-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .hero h1 {
+                font-size: 2.75rem;
+            }
+        }
+        
+        @media (min-width: 768px) {
+            .menu-toggle {
+                display: none;
+            }
+            
+            .nav {
+                display: block;
+                position: static;
+                background: transparent;
+                border: none;
+                box-shadow: none;
+            }
+            
+            .nav ul {
+                padding: 0;
+                display: flex;
+                gap: var(--spacing-md);
+            }
+            
+            .nav li {
+                margin-bottom: 0;
+            }
+            
+            .phone-link {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.375rem;
+            }
+            
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .location-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            section {
+                padding: var(--spacing-xl) var(--spacing-lg);
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .trust-container {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .vehicles-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">Vince Battiato<br>Mechanical Repairs</a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav class="nav" id="navMenu">
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#vehicles">Vehicles</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#location">Location</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a href="tel:0297995083" class="phone-link">(02) 9799 5083</a>
+                <a href="#contact" class="btn btn-primary">Book Service</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <img src="assets/images/hero-workshop.jpg" alt="Professional automotive workshop in Croydon Park with mechanic servicing premium vehicle" class="hero-image">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Trusted Automotive Repairs<br>in Croydon Park</h1>
+            <p class="hero-subtitle">Highly skilled mechanic with 5.0 Google rating. Expert care for European vehicles, classic cars, 4WD, and everyday passenger cars. Honest advice, quality workmanship.</p>
+            <div class="hero-cta">
+                <a href="tel:0297995083" class="btn btn-primary">Call (02) 9799 5083</a>
+                <a href="#contact" class="btn btn-secondary">Enquire Online</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="trust-bar">
+        <div class="trust-container">
+            <div class="trust-item">
+                <span class="stars">★★★★★</span>
+                <span><strong>5.0</strong> Google Rating</span>
+            </div>
+            <div class="trust-item">
+                <strong>Highly Trusted</strong> Local Mechanic
+            </div>
+            <div class="trust-item">
+                <strong>European & Classic</strong> Specialists
+            </div>
+            <div class="trust-item">
+                <strong>Inner West</strong> Sydney
+            </div>
+        </div>
+    </div>
+
+    <section id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive mechanical repairs and servicing for all vehicle types</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>General Mechanical Repairs</h3>
+                    <p>Complete mechanical repairs and maintenance for all makes and models. Thorough diagnostics and honest recommendations for your vehicle.</p>
+                    <a href="#contact" class="service-cta">Book a Repair →</a>
+                </div>
+                <div class="service-card">
+                    <h3>Logbook Servicing</h3>
+                    <p>Factory-scheduled servicing that maintains your new car warranty. We use quality parts and follow manufacturer specifications precisely.</p>
+                    <a href="#contact" class="service-cta">Schedule Service →</a>
+                </div>
+                <div class="service-card">
+                    <h3>European & Premium Vehicles</h3>
+                    <p>Specialist servicing for European marques including BMW, Mercedes-Benz, Audi, Volkswagen, and other premium vehicles requiring expert attention.</p>
+                    <a href="#contact" class="service-cta">Get Expert Care →</a>
+                </div>
+                <div class="service-card">
+                    <h3>Classic Car Servicing</h3>
+                    <p>Careful, knowledgeable service for classic and vintage vehicles. We understand the unique requirements of older cars and treat them with appropriate care.</p>
+                    <a href="#contact" class="service-cta">Restore Your Classic →</a>
+                </div>
+                <div class="service-card">
+                    <h3>4WD & Off-Road Vehicles</h3>
+                    <p>Specialist servicing for 4WD and off-road vehicles. Pre-trip inspections, suspension work, and repairs for touring and adventure vehicles.</p>
+                    <a href="#contact" class="service-cta">Prepare Your 4WD →</a>
+                </div>
+                <div class="service-card">
+                    <h3>Brakes & Suspension</h3>
+                    <p>Complete brake system repairs and suspension work. Safety-critical components serviced to the highest standard with quality parts.</p>
+                    <a href="#contact" class="service-cta">Safety Check →</a>
+                </div>
+                <div class="service-card">
+                    <h3>Diagnostics</h3>
+                    <p>Advanced diagnostic equipment and experienced troubleshooting. We identify problems accurately and explain findings clearly.</p>
+                    <a href="#contact" class="service-cta">Diagnose Issues →</a>
+                </div>
+                <div class="service-card">
+                    <h3>Engine & Drivetrain</h3>
+                    <p>Engine repairs, timing belt replacement, transmission servicing, and drivetrain work. Complex mechanical work handled with skill and care.</p>
+                    <a href="#contact" class="service-cta">Expert Engine Work →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Vince Battiato Mechanical Repairs</h2>
+                <p>A reputation built on trust, skill, and honest workmanship</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Proven Trust & Reputation</h3>
+                    <p>5.0 Google rating reflects consistently excellent service. We earn our reputation through quality work and honest advice, one vehicle at a time.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Careful, Skilled Workmanship</h3>
+                    <p>Every vehicle receives thorough attention from an experienced mechanic. We take pride in doing the job properly and treating your car with care.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Specialist Vehicle Experience</h3>
+                    <p>Extensive experience with European cars, classic vehicles, and 4WD. We understand the unique requirements of specialist vehicles and service them correctly.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Honest, Straightforward Advice</h3>
+                    <p>Clear communication about what your vehicle needs. No unnecessary work recommended, just honest advice and fair pricing.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Local Inner West Business</h3>
+                    <p>Established local mechanic serving Croydon Park and the Inner West. Your neighbours trust us with their vehicles, from everyday cars to cherished classics.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Quality Parts & Service</h3>
+                    <p>We use quality replacement parts and follow proper service procedures. Your vehicle deserves the right parts fitted correctly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vehicles">
+        <div class="container">
+            <div class="section-header">
+                <h2>Vehicles We Service</h2>
+                <p>Expert care for a wide range of vehicles</p>
+            </div>
+            <div class="vehicles-grid">
+                <div class="vehicle-card">
+                    <img src="assets/images/euro-vehicle-service.jpg" alt="European luxury car being serviced by experienced mechanic">
+                    <div class="vehicle-overlay">
+                        <h3>European & Premium</h3>
+                        <p>BMW, Mercedes, Audi, VW and other European marques</p>
+                    </div>
+                </div>
+                <div class="vehicle-card">
+                    <img src="assets/images/classic-car-service.jpg" alt="Classic vintage car receiving careful restoration and mechanical service">
+                    <div class="vehicle-overlay">
+                        <h3>Classic Vehicles</h3>
+                        <p>Vintage and classic cars treated with appropriate care</p>
+                    </div>
+                </div>
+                <div class="vehicle-card">
+                    <img src="assets/images/4wd-offroad-service.jpg" alt="Four-wheel drive and off-road vehicle undergoing suspension and mechanical service">
+                    <div class="vehicle-overlay">
+                        <h3>4WD & Off-Road</h3>
+                        <p>Specialist service for touring and adventure vehicles</p>
+                    </div>
+                </div>
+                <div class="vehicle-card">
+                    <img src="assets/images/passenger-vehicle-service.jpg" alt="Everyday passenger car being serviced with professional care and expertise">
+                    <div class="vehicle-overlay">
+                        <h3>Everyday Passenger Cars</h3>
+                        <p>All makes and models serviced to high standards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Vince Battiato Mechanical Repairs</h2>
+                    <p>Vince Battiato Mechanical Repairs is a trusted local workshop serving Croydon Park and the Inner West. Our reputation is built on skilled workmanship, honest advice, and genuine care for every vehicle we service.</p>
+                    <p>We have extensive experience with European and premium vehicles, classic cars, and 4WD vehicles, alongside everyday passenger cars. This breadth of experience means we understand what different vehicles need and how to service them properly.</p>
+                    <p>Our 5.0 Google rating reflects consistent quality and customer satisfaction. We take pride in our work and treat every vehicle with the care it deserves.</p>
+                    <p>Located on Georges River Road in Croydon Park, we are a local business you can trust with your vehicle.</p>
+                </div>
+                <div class="about-image">
+                    <img src="assets/images/workshop-interior.jpg" alt="Clean professional automotive workshop with quality tools and equipment">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Trusted by drivers throughout the Inner West</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">Vince has been servicing my BMW for years. His knowledge of European cars is excellent and he always explains exactly what needs doing. Honest mechanic who does quality work.</p>
+                    <p class="testimonial-author">Michael T.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">Finally found a mechanic I can trust with my classic Alfa Romeo. Vince understands older cars and takes proper care with them. His workmanship is first-rate and pricing is fair.</p>
+                    <p class="testimonial-author">David R.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">Exceptional service on my Land Cruiser. Vince thoroughly checked everything before our trip and explained all the work clearly. Great peace of mind knowing the vehicle was properly prepared.</p>
+                    <p class="testimonial-author">Sarah M.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">I have been bringing my family cars to Vince for over ten years. Always reliable, always honest, always quality work. Would not go anywhere else.</p>
+                    <p class="testimonial-author">Robert K.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">Vince diagnosed an issue my previous mechanic could not figure out. He took the time to properly investigate and fixed it correctly the first time. Highly recommend.</p>
+                    <p class="testimonial-author">Jennifer L.</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">Outstanding service on my Mercedes. Vince is clearly experienced with European cars and did excellent work. Communication was clear and pricing was transparent throughout.</p>
+                    <p class="testimonial-author">Peter S.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location">
+        <div class="container">
+            <div class="section-header">
+                <h2>Location & Hours</h2>
+                <p>Conveniently located in Croydon Park, Inner West Sydney</p>
+            </div>
+            <div class="location-grid">
+                <div class="location-info">
+                    <h3>Address</h3>
+                    <div class="location-details">
+                        <p><strong>Vince Battiato Mechanical Repairs</strong></p>
+                        <p>Rear 45 Georges River Road</p>
+                        <p>Croydon Park NSW 2133</p>
+                        <p><em>Entry via Croydon Avenue</em></p>
+                        <p><strong>Phone:</strong> <a href="tel:0297995083">(02) 9799 5083</a></p>
+                    </div>
+                    
+                    <h3>Opening Hours</h3>
+                    <div class="hours-table">
+                        <div class="hours-row">
+                            <span>Monday - Friday</span>
+                            <span>8:00am - 5:00pm</span>
+                        </div>
+                        <div class="hours-row">
+                            <span>Saturday</span>
+                            <span>8:30am - 1:00pm</span>
+                        </div>
+                        <div class="hours-row">
+                            <span>Sunday</span>
+                            <span>Closed</span>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.875rem; color: var(--color-grey); margin-top: var(--spacing-sm); font-style: italic;">*Public holiday timings may vary. Please call ahead to confirm.</p>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.822634582083!2d151.1114603!3d-33.89422150000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12baede368472d%3A0xe64136f77f760a6e!2sVince%20Battiato%20Mechanical%20Repairs!5e0!3m2!1sen!2sau!4v1767147016583!5m2!1sen!2sau" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Vince Battiato Mechanical Repairs Location Map"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Call us on (02) 9799 5083 or send an enquiry</p>
+            </div>
+            <div class="form-container">
+                <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="d7876a9f-fcfa-4a6f-9a4b-e5c8b9d2e4f1">
+                    <input type="hidden" name="subject" value="New Service Enquiry from Vince Battiato Website">
+                    <input type="hidden" name="from_name" value="Vince Battiato Mechanical Repairs">
+                    <input type="hidden" name="redirect" value="https://yourdomain.com/thank-you">
+                    
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required aria-required="true" placeholder="Your full name">
+                        <span class="error-message">Please enter your name</span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required aria-required="true" placeholder="(02) 1234 5678">
+                        <span class="error-message">Please enter your phone number</span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required aria-required="true" placeholder="your.email@example.com">
+                        <span class="error-message">Please enter a valid email</span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="vehicle">Vehicle Details (Optional)</label>
+                        <input type="text" id="vehicle" name="vehicle" placeholder="e.g., 2020 BMW X3">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message / Service Required</label>
+                        <textarea id="message" name="message" required aria-required="true" placeholder="Tell us about your vehicle and what service you need..."></textarea>
+                        <span class="error-message">Please enter your message</span>
+                    </div>
+                    
+                    <div class="form-group" style="margin-bottom: var(--spacing-md);">
+                        <div class="g-recaptcha" data-sitekey="6LdHhH0qAAAAAEJczx-5Wn3i3k6fHKQsUw6z3xrP"></div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;">Send Enquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h4>Service Areas</h4>
+                <p>Croydon Park<br>
+                Enfield<br>
+                Burwood<br>
+                Strathfield<br>
+                Ashfield<br>
+                Inner West Sydney</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><strong>Vince Battiato Mechanical Repairs</strong><br>
+                Rear 45 Georges River Road<br>
+                Croydon Park NSW 2133<br>
+                <a href="tel:0297995083">(02) 9799 5083</a></p>
+            </div>
+            <div class="footer-section">
+                <h4>Hours</h4>
+                <p>Monday - Friday: 8:00am - 5:00pm<br>
+                Saturday: 8:30am - 1:00pm<br>
+                Sunday: Closed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Vince Battiato Mechanical Repairs is a trusted local mechanic in Croydon Park serving the Inner West with expert automotive repairs and servicing for European cars, classic vehicles, 4WD, and all passenger cars. Located on Georges River Road with convenient access via Croydon Avenue.</p>
+            <p>&copy; 2026 Vince Battiato Mechanical Repairs. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        menuToggle.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+        });
+        
+        document.querySelectorAll('#navMenu a').forEach(link => {
+            link.addEventListener('click', function() {
+                navMenu.classList.remove('active');
+            });
+        });
+        
+        const form = document.getElementById('contactForm');
+        
+        form.addEventListener('submit', function(e) {
+            let isValid = true;
+            const formGroups = form.querySelectorAll('.form-group');
+            
+            formGroups.forEach(group => {
+                const input = group.querySelector('input[required], textarea[required]');
+                if (input && !input.value.trim()) {
+                    group.classList.add('error');
+                    isValid = false;
+                } else if (input) {
+                    group.classList.remove('error');
+                }
+                
+                if (input && input.type === 'email') {
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(input.value)) {
+                        group.classList.add('error');
+                        isValid = false;
+                    }
+                }
+            });
+            
+            // Check reCAPTCHA
+            const recaptchaResponse = grecaptcha.getResponse();
+            if (!recaptchaResponse) {
+                alert('Please complete the reCAPTCHA');
+                isValid = false;
+            }
+            
+            if (!isValid) {
+                e.preventDefault();
+            }
+        });
+        
+        const inputs = form.querySelectorAll('input, textarea');
+        inputs.forEach(input => {
+            input.addEventListener('input', function() {
+                const formGroup = this.closest('.form-group');
+                if (formGroup && formGroup.classList.contains('error') && this.value.trim()) {
+                    formGroup.classList.remove('error');
+                }
+            });
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && href !== '') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+        
+        // Ensure phone links work
+        document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Allow default behavior for tel links
+            });
+        });
+    </script>
+</body>
+</html>
